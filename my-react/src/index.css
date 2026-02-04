@@ -1,0 +1,29 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-top: 20px;
+  box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.2);
+  background-color: beige;
+}
+
+* {
+  margin: 0;
+  margin-bottom: 0;
+}
+
+.pfp {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  margin-bottom: 3px;
+}
+
+.name {
+  text-align: center;
+}
+
+.desc {
+  text-align: center;
+}
